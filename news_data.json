@@ -1,5 +1,37 @@
 [
   {
+    "title": "US and Argentina Sign Strategic Technology Prosperity Deal",
+    "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+    "category": "WORLD",
+    "importance": "MAJOR",
+    "summary": "The United States and Argentina signed a bilateral Technology Prosperity Deal focused on artificial intelligence, critical minerals, and space projects. The agreement establishes formal economic cooperation across five strategic sectors.",
+    "point1": "The US and Argentina executed a bilateral Technology Prosperity Deal across five primary areas.",
+    "point2": "The treaty provides a framework for US funding of a major artificial intelligence project in Argentina.",
+    "point3": "No confirmed timeline reported.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "WIRED",
+    "rss_image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg",
+    "image_url": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg",
+    "timestamp_epoch": 1797464458,
+    "timestamp_display": "Dec 16 • 11:44 PM UTC"
+  },
+  {
+    "title": "Google Launches Titanium Frontier Cybersecurity AI Model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "category": "AI",
+    "importance": "MAJOR",
+    "summary": "Google has launched Titanium, its first dedicated frontier cybersecurity AI model. The company reported that the model was used by researchers to identify zero-day vulnerabilities in critical infrastructure and software systems.",
+    "point1": "Titanium is Google's first frontier AI model specifically dedicated to cybersecurity.",
+    "point2": "Google stated the model successfully helped security researchers uncover zero-day flaws in critical systems.",
+    "point3": "No confirmed timeline reported.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "TechCrunch AI",
+    "rss_image": "",
+    "image_url": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=1000&q=85",
+    "timestamp_epoch": 1797464458,
+    "timestamp_display": "Dec 16 • 11:44 PM UTC"
+  },
+  {
     "title": "Former Larsen & Toubro Chairman A.M. Naik Dies at 84",
     "url": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
     "category": "INDIA",
