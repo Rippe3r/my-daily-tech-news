@@ -1,5 +1,37 @@
 [
   {
+    "title": "UN Security Council Votes to Phase Out Peacekeeping Mission in Lebanon",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "category": "WORLD",
+    "importance": "MAJOR",
+    "summary": "The United Nations Security Council adopted a resolution approving a phased withdrawal of the UNIFIL peacekeeping force in Lebanon over the next year. The measure allows peacekeepers to continue limited operational tasks while winding down overall operations.",
+    "point1": "The UN Security Council voted to initiate a gradual withdrawal of UNIFIL forces from southern Lebanon.",
+    "point2": "The decision alters the long-standing international peacekeeping mandate along the Israeli-Lebanese border.",
+    "point3": "The withdrawal process is scheduled to take place over the next 12 months.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "BBC World",
+    "rss_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+    "timestamp_epoch": 1797635758,
+    "timestamp_display": "Dec 18 • 11:17 PM UTC"
+  },
+  {
+    "title": "Luigi Mangione Sentenced to Over 35 Years in Prison for Murder of Healthcare CEO",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "category": "WORLD",
+    "importance": "MAJOR",
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison for the targeted killing of UnitedHealthcare CEO Brian Thompson. The sentence followed victim impact statements from Thompson's family and a detailed court statement from Mangione.",
+    "point1": "A U.S. court sentenced Luigi Mangione to over 35 years in prison for the murder of UnitedHealthcare CEO Brian Thompson.",
+    "point2": "The ruling concludes a high-profile criminal prosecution stemming from the targeted December shooting.",
+    "point3": "The sentence was formally handed down on December 18, 2026.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "BBC World",
+    "rss_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+    "timestamp_epoch": 1797635758,
+    "timestamp_display": "Dec 18 • 11:17 PM UTC"
+  },
+  {
     "title": "Indian Government to Introduce Bill Raising FDI Limit in Public Sector Banks",
     "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
     "category": "INDIA",
