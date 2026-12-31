@@ -1,5 +1,37 @@
 [
   {
+    "title": "Australian Supermarket Giant Woolworths Incurs $647 Million Loss From Cyber-Attack",
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "category": "WORLD",
+    "importance": "MAJOR",
+    "summary": "Australian retailer Woolworths disclosed a $647 million financial loss following a major cyber-attack. The security incident forced the supermarket chain to shut down its website and digital customer portals earlier in the month.",
+    "point1": "Woolworths calculated a total financial impact of $647 million due to the security breach.",
+    "point2": "Unauthorized network access disrupted operations, forcing an immediate offline operational shutdown.",
+    "point3": "No confirmed timeline reported.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "BBC World",
+    "rss_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+    "timestamp_epoch": 1798687114,
+    "timestamp_display": "Dec 31 • 03:19 AM UTC"
+  },
+  {
+    "title": "Death Toll Reaches 23 in Jammu & Kashmir and Ladakh Avalanches",
+    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+    "category": "INDIA",
+    "importance": "MAJOR",
+    "summary": "The death toll from severe avalanches across Jammu & Kashmir and Ladakh has risen to 23, with three individuals reported missing. Multiple response agencies, including the Indian Army and Border Roads Organisation, are conducting rescue and road restoration operations.",
+    "point1": "Avalanches in Jammu & Kashmir and Ladakh have claimed 23 lives.",
+    "point2": "Emergency services including the police, Indian Army, and BRO are leading relief and clearance efforts.",
+    "point3": "Search operations remain ongoing for three missing individuals.",
+    "verification": "DIRECT_REPUTABLE_REPORT",
+    "source_name": "The Hindu",
+    "rss_image": "https://th-i.thgim.com/public/incoming/rvlpcd/article71874179.ece/alternates/LANDSCAPE_1200/20261230473L.jpg",
+    "image_url": "https://th-i.thgim.com/public/incoming/rvlpcd/article71874179.ece/alternates/LANDSCAPE_1200/20261230473L.jpg",
+    "timestamp_epoch": 1798687114,
+    "timestamp_display": "Dec 31 • 03:19 AM UTC"
+  },
+  {
     "title": "More Than 30 Christians Killed in Militant Attacks in Mozambique",
     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
     "category": "WORLD",
